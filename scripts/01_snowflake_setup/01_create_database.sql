@@ -1,3 +1,5 @@
+--Practicing Git branch workflow (Unchanged from original main)
+
 -- Set up the defaults
 CREATE WAREHOUSE IF NOT EXISTS COMPUTE_WH;
 USE WAREHOUSE COMPUTE_WH;
