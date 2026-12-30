@@ -1,7 +1,8 @@
 WITH raw_hosts AS (
     SELECT
         *
-    FROM {{ source('airbnb', 'raw_hosts') }}
+    FROM {{ source('airbnb', 'hosts') }}
+)
 SELECT
     id AS host_id,
     NAME AS host_name,

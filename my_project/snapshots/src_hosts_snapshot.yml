@@ -1,0 +1,9 @@
+snapshots: 
+    - name: scd_src_hosts
+      relation: source('airbnb', 'hosts')
+      config: 
+        unique_key: id
+        updated_at: updated_at
+        strategy: timestamp ## these are strategies for timesetamp - 1) timestamp (when dbt takesa  look at the timestamp); 2) check (when dbt checks for changes in the row); 3) creating your own macro. 
+        hard_deletes: invalidate # when a record gets deleted - dbt will update the end column to indicate that the record has been deleted by the user/account. 
+        ## what if someone deletes a row? dbt will not delete the row in the snapshot table. It will just mark it as deleted? By default, dbt ignores them. 

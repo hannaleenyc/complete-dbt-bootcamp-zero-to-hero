@@ -2,7 +2,7 @@ WITH raw_reviews AS (
     SELECT
         *
     FROM
-        {{ source('airbnb', 'raw_reviews') }}
+        {{ source('airbnb', 'reviews') }}
 )
 SELECT
     listing_id,
